@@ -7,4 +7,4 @@ Having a typescript file `register.tsx`
 and a line of code with a reference to the translation key `minLength: { value: 5, errorMessage: translate('global.messages.validate.email.minlength') }`
 <br/>
 -> only one click on that line and then it shows you all the occurrences of that key
-![](https://giphy.com/embed/h46oi3g6UW4kN4OKjb)
+![Example](https://media.giphy.com/media/h46oi3g6UW4kN4OKjb/source.gif)
