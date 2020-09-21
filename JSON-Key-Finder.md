@@ -1,4 +1,4 @@
-JSON Key Finder plugin was initially developed starting from a basic need.
+# How it works?
 <br/>
 Let's assume that we have a front-end application that keeps the translations in some JSON files:
 <br/>
