@@ -1,6 +1,8 @@
 # How it works?
 
 Let's assume that we have a front-end application that keeps the translations in some JSON files:
+
+***
 JHipster use case:
 * Having a typescript file `register.tsx`
 
